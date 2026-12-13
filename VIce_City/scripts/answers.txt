@@ -1,0 +1,11 @@
+https://scene404.to/releases/gta6-pc-b2026
+0x6b19513d
+BGInfo.exe
+rundll32.exe,amdfwtk.dll,AMDFirmwareInit
+FILE_DEVICE_SECURE_OPEN
+0x9387c9f330c0
+lsass.exe
+0x9387c9217e10_0xdf0ba64fe660
+0x222030
+0x31657308
+5
